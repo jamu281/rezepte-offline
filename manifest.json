@@ -1,0 +1,11 @@
+{
+  "name": "Rezepte offline",
+  "short_name": "Rezepte offline",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f7fb",
+  "theme_color": "#8ccbee",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }]
+}
